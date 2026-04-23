@@ -1,0 +1,138 @@
+# ===================================================================
+#                      Python .gitignore
+# ===================================================================
+
+# 1. Byte-compiled / optimized / DLL files
+# -------------------------------------------------------------------
+__pycache__/
+*.py[cod]
+*$py.class$
+
+# 2. C extensions
+# -------------------------------------------------------------------
+*.so
+
+# 3. Distribution / packaging
+# -------------------------------------------------------------------
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# 4. PyInstaller
+# -------------------------------------------------------------------
+# Usually these files are created by PyInstaller.
+# You should commit your .spec file, but not the temp files.
+*.spec
+dist/
+build/
+
+# 5. Virtual Environments (非常重要！)
+# -------------------------------------------------------------------
+# 永远不要提交你的虚拟环境文件夹
+.venv/
+venv/
+VENV/
+env/
+ENV/
+env.bak/
+venv.bak/
+
+# 6. Streamlit & Web Framework Specific
+# -------------------------------------------------------------------
+# Streamlit 的配置文件和秘密文件，绝对不能提交！
+.streamlit/secrets.toml
+
+# 其他可能的 web 框架 session 文件
+*.session
+
+# 7. SQLite Databases (重要！)
+# -------------------------------------------------------------------
+# 通常不建议将数据库文件本身提交到 Git。
+# 你应该提交的是 schema 定义和迁移脚本。
+*.db
+*.db-journal
+*.sqlite
+*.sqlite3
+
+# 8. IDE and Editor directories
+# -------------------------------------------------------------------
+# 忽略各种编辑器和IDE生成的配置文件夹
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# 9. Operating System generated files
+# -------------------------------------------------------------------
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# 10. Log and Cache files
+# -------------------------------------------------------------------
+# 忽略日志文件和缓存文件
+logs/
+*.log
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.cache/
+
+# 11. Secrets and Environment Variables (极其重要！)
+# -------------------------------------------------------------------
+# 忽略存放环境变量的文件
+.env
+.env.*
+*.env
+.env.local
+secrets.toml # 如果你没有放在 .streamlit 文件夹下
+
+# 12. Reports and Outputs
+# -------------------------------------------------------------------
+# 忽略测试报告、覆盖率报告等
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+
+# 13. Jupyter Notebook
+# -------------------------------------------------------------------
+.ipynb_checkpoints
+profile_default/
+ipython_config.py
+
+# ===================================================================
+#                 Project Specific (在这里添加你自己的)
+# ===================================================================
+# 例如，如果你有临时的 CSV 或 Parquet 输出文件
+# output/
+# *.csv
+# *.parquet
+ 
+
+config.toml
